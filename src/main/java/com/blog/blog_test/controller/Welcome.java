@@ -17,4 +17,15 @@ public class Welcome {
     public String greet(){
         return "good evening: ";
     }
+
+
+    @GetMapping("age/{age}")
+    public String id(@PathVariable int age){
+        if (age < 18){
+            return "you are not eligible for voting thank you ";
+        }
+        else {
+            return "you are  eligible for voting move forward :) ";
+        }
+    }
 }
