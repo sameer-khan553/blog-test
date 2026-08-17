@@ -12,4 +12,9 @@ public class Welcome {
     public String hello(@PathVariable String name){
         return "good morning: " + name;
     }
+
+    @GetMapping("/greet")
+    public String greet(){
+        return "good evening: ";
+    }
 }
